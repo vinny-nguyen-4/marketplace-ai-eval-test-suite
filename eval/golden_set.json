@@ -1,0 +1,5202 @@
+[
+ {
+  "external_id": "G-00000",
+  "marketplace": "Amazon",
+  "title": "Riverstone Throw Pillow",
+  "description": "great value, ships fast",
+  "price": 65.78,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00001",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Dish Rack",
+  "description": "dishwasher safe",
+  "price": 53.07,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00002",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Tan Fire Starter",
+  "description": "water resistant and packable",
+  "price": 56.3,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00003",
+  "marketplace": "Walmart",
+  "title": "Summit & Co Coffee Mugs 24-Pack",
+  "description": "keeps your kitchen organized",
+  "price": 81.83,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 24
+  }
+ },
+ {
+  "external_id": "G-00004",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Navy Polo Shirt Size S",
+  "description": "relaxed fit for everyday wear",
+  "price": 152.96,
+  "label": "Apparel",
+  "attributes": {
+   "color": "navy",
+   "size": "S",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00005",
+  "marketplace": "Amazon",
+  "title": "Riverstone Gray Fleece Pullover Size XL",
+  "description": "machine washable cotton blend",
+  "price": 236.2,
+  "label": "Apparel",
+  "attributes": {
+   "color": "gray",
+   "size": "XL",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00006",
+  "marketplace": "Walmart",
+  "title": "Northpeak Navy Trekking Poles",
+  "description": "water resistant and packable",
+  "price": 23.97,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00007",
+  "marketplace": "Shopify",
+  "title": "Riverstone Cast Iron Skillet 2-Pack",
+  "description": "great for everyday cooking",
+  "price": 103.71,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 2
+  }
+ },
+ {
+  "external_id": "G-00008",
+  "marketplace": "Walmart",
+  "title": "Riverstone White Cargo Shorts Size M",
+  "description": "relaxed fit for everyday wear",
+  "price": 230.86,
+  "label": "Apparel",
+  "attributes": {
+   "color": "white",
+   "size": "M",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00009",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Olive Water Shoes",
+  "description": "great value, ships fast",
+  "price": 76.81,
+  "label": "Footwear",
+  "attributes": {
+   "color": "olive",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00010",
+  "marketplace": "Walmart",
+  "title": "Riverstone Rain Boots",
+  "description": "lightweight with arch support",
+  "price": 200.3,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00011",
+  "marketplace": "Shopify",
+  "title": "Brightline Black Usb-C Charger",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 208.81,
+  "label": "Electronics",
+  "attributes": {
+   "color": "black",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00012",
+  "marketplace": "Walmart",
+  "title": "Pinecrest Tan Phone Case",
+  "description": "plug and play compatible",
+  "price": 135.45,
+  "label": "Electronics",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00013",
+  "marketplace": "Amazon",
+  "title": "Brightline Running Shoes",
+  "description": "true to size fit",
+  "price": 80.61,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00014",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods Water Filter",
+  "description": "built for backcountry trips",
+  "price": 81.23,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00015",
+  "marketplace": "Walmart",
+  "title": "Pinecrest Tan Water Filter",
+  "description": "built for backcountry trips",
+  "price": 241.1,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00016",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Gray Usb-C Charger",
+  "description": "plug and play compatible",
+  "price": 35.31,
+  "label": "Electronics",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00017",
+  "marketplace": "Walmart",
+  "title": "Brightline Gray Hdmi Cable",
+  "description": "great value, ships fast",
+  "price": 170.85,
+  "label": "Electronics",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00018",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Electrolyte Mix",
+  "description": "no artificial flavors",
+  "price": 88.96,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00019",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods Tan Camp Chair",
+  "description": "built for backcountry trips",
+  "price": 46.23,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00020",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Tan Headlamp",
+  "description": "great value, ships fast",
+  "price": 165.51,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00021",
+  "marketplace": "Walmart",
+  "title": "Summit & Co Black Hoodie Size M",
+  "description": "machine washable cotton blend",
+  "price": 233.54,
+  "label": "Apparel",
+  "attributes": {
+   "color": "black",
+   "size": "M",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00022",
+  "marketplace": "Shopify",
+  "title": "Pinecrest Gray Hdmi Cable",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 193.16,
+  "label": "Electronics",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00023",
+  "marketplace": "Amazon",
+  "title": "Northpeak Running Shoes",
+  "description": "cushioned sole with great grip",
+  "price": 106.53,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00024",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Webcam",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 190.14,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00025",
+  "marketplace": "Walmart",
+  "title": "Riverstone Throw Pillow 6-Pack",
+  "description": "dishwasher safe",
+  "price": 217.51,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 6
+  }
+ },
+ {
+  "external_id": "G-00026",
+  "marketplace": "Amazon",
+  "title": "Pinecrest Gray Dry Bag",
+  "description": "built for backcountry trips",
+  "price": 71.3,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00027",
+  "marketplace": "Shopify",
+  "title": "Riverstone Granola",
+  "description": "ready to eat snack",
+  "price": 222.76,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00028",
+  "marketplace": "Amazon",
+  "title": "Northpeak Coffee Mugs",
+  "description": "great for everyday cooking",
+  "price": 85.12,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00029",
+  "marketplace": "Shopify",
+  "title": "Brightline Cast Iron Skillet",
+  "description": "dishwasher safe",
+  "price": 71.74,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00030",
+  "marketplace": "Walmart",
+  "title": "Brightline Navy Beanie Size S",
+  "description": "great value, ships fast",
+  "price": 129.79,
+  "label": "Apparel",
+  "attributes": {
+   "color": "navy",
+   "size": "S",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00031",
+  "marketplace": "Walmart",
+  "title": "Riverstone Beef Jerky",
+  "description": "no artificial flavors",
+  "price": 60.48,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00032",
+  "marketplace": "Shopify",
+  "title": "Pinecrest Red Hiking Boots",
+  "description": "lightweight with arch support",
+  "price": 230.03,
+  "label": "Footwear",
+  "attributes": {
+   "color": "red",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00033",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Protein Bars 24-Pack",
+  "description": "no artificial flavors",
+  "price": 182.29,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 24
+  }
+ },
+ {
+  "external_id": "G-00034",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Tan Sandals",
+  "description": "lightweight with arch support",
+  "price": 91.06,
+  "label": "Footwear",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00035",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Water Filter",
+  "description": "great value, ships fast",
+  "price": 223.7,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00036",
+  "marketplace": "Shopify",
+  "title": "Riverstone Gray Dry Bag",
+  "description": "great value, ships fast",
+  "price": 241.79,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00037",
+  "marketplace": "Amazon",
+  "title": "Riverstone Gray Camping Tent",
+  "description": "built for backcountry trips",
+  "price": 143.42,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00038",
+  "marketplace": "Amazon",
+  "title": "Northpeak Fire Starter",
+  "description": "built for backcountry trips",
+  "price": 194.42,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00039",
+  "marketplace": "Amazon",
+  "title": "Brightline White Power Bank",
+  "description": "great value, ships fast",
+  "price": 36.66,
+  "label": "Electronics",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00040",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Black Polo Shirt Size S",
+  "description": "soft breathable fabric",
+  "price": 172.15,
+  "label": "Apparel",
+  "attributes": {
+   "color": "black",
+   "size": "S",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00041",
+  "marketplace": "Amazon",
+  "title": "Northpeak Red Smart Plug",
+  "description": "great value, ships fast",
+  "price": 174.63,
+  "label": "Electronics",
+  "attributes": {
+   "color": "red",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00042",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods White Polo Shirt",
+  "description": "great value, ships fast",
+  "price": 247.94,
+  "label": "Apparel",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00043",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Tan Sneakers",
+  "description": "great value, ships fast",
+  "price": 143.13,
+  "label": "Footwear",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00044",
+  "marketplace": "Walmart",
+  "title": "Riverstone Joggers Size L",
+  "description": "soft breathable fabric",
+  "price": 49.08,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": "L",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00045",
+  "marketplace": "Walmart",
+  "title": "Northpeak Coffee Mugs",
+  "description": "dishwasher safe",
+  "price": 22.21,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00046",
+  "marketplace": "Shopify",
+  "title": "Brightline Sparkling Water 12-Pack",
+  "description": "great value, ships fast",
+  "price": 43.33,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 12
+  }
+ },
+ {
+  "external_id": "G-00047",
+  "marketplace": "Amazon",
+  "title": "Pinecrest Tan Fire Starter",
+  "description": "built for backcountry trips",
+  "price": 226.93,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00048",
+  "marketplace": "Shopify",
+  "title": "Pinecrest Sandals",
+  "description": "great value, ships fast",
+  "price": 67.11,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00049",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Bear Canister",
+  "description": "great value, ships fast",
+  "price": 133.02,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00050",
+  "marketplace": "Shopify",
+  "title": "Pinecrest Black Dry Bag",
+  "description": "built for backcountry trips",
+  "price": 86.21,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "black",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00051",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Black Hiking Boots",
+  "description": "great value, ships fast",
+  "price": 231.6,
+  "label": "Footwear",
+  "attributes": {
+   "color": "black",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00052",
+  "marketplace": "Shopify",
+  "title": "Riverstone Gray Headlamp",
+  "description": "great value, ships fast",
+  "price": 76.65,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00053",
+  "marketplace": "Shopify",
+  "title": "Northpeak Olive Camp Chair",
+  "description": "built for backcountry trips",
+  "price": 68.05,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "olive",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00054",
+  "marketplace": "Walmart",
+  "title": "Northpeak Chef Knife 4-Pack",
+  "description": "great value, ships fast",
+  "price": 8.44,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 4
+  }
+ },
+ {
+  "external_id": "G-00055",
+  "marketplace": "Amazon",
+  "title": "Riverstone Tan Hdmi Cable",
+  "description": "great value, ships fast",
+  "price": 56.12,
+  "label": "Electronics",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00056",
+  "marketplace": "Walmart",
+  "title": "Brightline Label Printer",
+  "description": "fast charging and long battery life",
+  "price": 32.04,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00057",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Cast Iron Skillet",
+  "description": "keeps your kitchen organized",
+  "price": 141.35,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00058",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Dish Rack 6-Pack",
+  "description": "dishwasher safe",
+  "price": 19.85,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 6
+  }
+ },
+ {
+  "external_id": "G-00059",
+  "marketplace": "Amazon",
+  "title": "Brightline Black Joggers Size L",
+  "description": "machine washable cotton blend",
+  "price": 112.8,
+  "label": "Apparel",
+  "attributes": {
+   "color": "black",
+   "size": "L",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00060",
+  "marketplace": "Walmart",
+  "title": "Northpeak Dish Rack",
+  "description": "great value, ships fast",
+  "price": 34.0,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00061",
+  "marketplace": "Walmart",
+  "title": "Pinecrest Polo Shirt",
+  "description": "machine washable cotton blend",
+  "price": 129.37,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00062",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Tan Water Shoes",
+  "description": "cushioned sole with great grip",
+  "price": 194.69,
+  "label": "Footwear",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00063",
+  "marketplace": "Shopify",
+  "title": "Brightline Olive Beanie Size S",
+  "description": "great value, ships fast",
+  "price": 24.57,
+  "label": "Apparel",
+  "attributes": {
+   "color": "olive",
+   "size": "S",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00064",
+  "marketplace": "Amazon",
+  "title": "Riverstone Gray Rain Boots",
+  "description": "lightweight with arch support",
+  "price": 8.82,
+  "label": "Footwear",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00065",
+  "marketplace": "Walmart",
+  "title": "Riverstone Phone Case",
+  "description": "great value, ships fast",
+  "price": 208.27,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00066",
+  "marketplace": "Amazon",
+  "title": "Riverstone Wireless Earbuds",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 177.59,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00067",
+  "marketplace": "Shopify",
+  "title": "Riverstone Polo Shirt Size S",
+  "description": "soft breathable fabric",
+  "price": 78.76,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": "S",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00068",
+  "marketplace": "Amazon",
+  "title": "Brightline Trekking Poles",
+  "description": "built for backcountry trips",
+  "price": 65.7,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00069",
+  "marketplace": "Shopify",
+  "title": "Brightline Coffee Mugs",
+  "description": "dishwasher safe",
+  "price": 79.43,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00070",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Bath Towels 4-Pack",
+  "description": "great for everyday cooking",
+  "price": 84.96,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 4
+  }
+ },
+ {
+  "external_id": "G-00071",
+  "marketplace": "Amazon",
+  "title": "Riverstone Work Boots",
+  "description": "lightweight with arch support",
+  "price": 140.72,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00072",
+  "marketplace": "Amazon",
+  "title": "Northpeak Tan Water Shoes",
+  "description": "lightweight with arch support",
+  "price": 6.59,
+  "label": "Footwear",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00073",
+  "marketplace": "Amazon",
+  "title": "Pinecrest Black Leggings Size S",
+  "description": "soft breathable fabric",
+  "price": 40.06,
+  "label": "Apparel",
+  "attributes": {
+   "color": "black",
+   "size": "S",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00074",
+  "marketplace": "Amazon",
+  "title": "Riverstone Power Bank",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 155.64,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00075",
+  "marketplace": "Shopify",
+  "title": "Riverstone Red Bluetooth Speaker",
+  "description": "great value, ships fast",
+  "price": 241.72,
+  "label": "Electronics",
+  "attributes": {
+   "color": "red",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00076",
+  "marketplace": "Walmart",
+  "title": "Summit & Co Dish Rack 6-Pack",
+  "description": "great value, ships fast",
+  "price": 175.16,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 6
+  }
+ },
+ {
+  "external_id": "G-00077",
+  "marketplace": "Walmart",
+  "title": "Riverstone Sparkling Water",
+  "description": "sealed for freshness",
+  "price": 180.72,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00078",
+  "marketplace": "Shopify",
+  "title": "Brightline Gray Water Shoes",
+  "description": "lightweight with arch support",
+  "price": 79.46,
+  "label": "Footwear",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00079",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Navy Beanie Size S",
+  "description": "machine washable cotton blend",
+  "price": 141.28,
+  "label": "Apparel",
+  "attributes": {
+   "color": "navy",
+   "size": "S",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00080",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Tan Wireless Earbuds",
+  "description": "great value, ships fast",
+  "price": 76.71,
+  "label": "Electronics",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00081",
+  "marketplace": "Amazon",
+  "title": "Pinecrest Navy Camp Chair",
+  "description": "great value, ships fast",
+  "price": 120.81,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00082",
+  "marketplace": "Walmart",
+  "title": "Summit & Co Dish Rack 24-Pack",
+  "description": "keeps your kitchen organized",
+  "price": 67.71,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 24
+  }
+ },
+ {
+  "external_id": "G-00083",
+  "marketplace": "Walmart",
+  "title": "Riverstone Gray Trail Runners",
+  "description": "cushioned sole with great grip",
+  "price": 100.05,
+  "label": "Footwear",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00084",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Sparkling Water 6-Pack",
+  "description": "ready to eat snack",
+  "price": 37.18,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 6
+  }
+ },
+ {
+  "external_id": "G-00085",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods Slip-On Loafers",
+  "description": "cushioned sole with great grip",
+  "price": 68.52,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00086",
+  "marketplace": "Walmart",
+  "title": "Summit & Co Red Rain Boots",
+  "description": "true to size fit",
+  "price": 26.75,
+  "label": "Footwear",
+  "attributes": {
+   "color": "red",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00087",
+  "marketplace": "Walmart",
+  "title": "Pinecrest Gray Bluetooth Speaker",
+  "description": "fast charging and long battery life",
+  "price": 63.45,
+  "label": "Electronics",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00088",
+  "marketplace": "Amazon",
+  "title": "Riverstone Trail Mix 2-Pack",
+  "description": "ready to eat snack",
+  "price": 241.42,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 2
+  }
+ },
+ {
+  "external_id": "G-00089",
+  "marketplace": "Amazon",
+  "title": "Northpeak Tan Webcam",
+  "description": "fast charging and long battery life",
+  "price": 114.96,
+  "label": "Electronics",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00090",
+  "marketplace": "Amazon",
+  "title": "Pinecrest Gray Bear Canister",
+  "description": "great value, ships fast",
+  "price": 153.36,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00091",
+  "marketplace": "Shopify",
+  "title": "Riverstone Rain Boots",
+  "description": "lightweight with arch support",
+  "price": 9.13,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00092",
+  "marketplace": "Walmart",
+  "title": "Brightline Black Camping Tent",
+  "description": "great value, ships fast",
+  "price": 212.72,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "black",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00093",
+  "marketplace": "Shopify",
+  "title": "Brightline Coffee Mugs",
+  "description": "keeps your kitchen organized",
+  "price": 230.54,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00094",
+  "marketplace": "Shopify",
+  "title": "Brightline Navy Label Printer",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 68.93,
+  "label": "Electronics",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00095",
+  "marketplace": "Shopify",
+  "title": "Pinecrest Beef Jerky",
+  "description": "ready to eat snack",
+  "price": 247.45,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00096",
+  "marketplace": "Amazon",
+  "title": "Pinecrest Beef Jerky 4-Pack",
+  "description": "no artificial flavors",
+  "price": 46.53,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 4
+  }
+ },
+ {
+  "external_id": "G-00097",
+  "marketplace": "Walmart",
+  "title": "Riverstone Navy Camping Tent",
+  "description": "water resistant and packable",
+  "price": 92.18,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00098",
+  "marketplace": "Walmart",
+  "title": "Brightline Slip-On Loafers",
+  "description": "great value, ships fast",
+  "price": 118.3,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00099",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Gray Hammock",
+  "description": "built for backcountry trips",
+  "price": 173.92,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00100",
+  "marketplace": "Shopify",
+  "title": "Pinecrest White Windbreaker Size XL",
+  "description": "soft breathable fabric",
+  "price": 101.6,
+  "label": "Apparel",
+  "attributes": {
+   "color": "white",
+   "size": "XL",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00101",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Navy Hdmi Cable",
+  "description": "great value, ships fast",
+  "price": 243.67,
+  "label": "Electronics",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00102",
+  "marketplace": "Amazon",
+  "title": "Riverstone Rain Boots",
+  "description": "lightweight with arch support",
+  "price": 87.92,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00103",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods Gray Running Shoes",
+  "description": "true to size fit",
+  "price": 244.08,
+  "label": "Footwear",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00104",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Cutting Board 4-Pack",
+  "description": "keeps your kitchen organized",
+  "price": 109.45,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 4
+  }
+ },
+ {
+  "external_id": "G-00105",
+  "marketplace": "Walmart",
+  "title": "Brightline Navy Dry Bag",
+  "description": "ideal for camping and hiking",
+  "price": 143.9,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00106",
+  "marketplace": "Shopify",
+  "title": "Pinecrest Trekking Poles",
+  "description": "great value, ships fast",
+  "price": 131.6,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00107",
+  "marketplace": "Amazon",
+  "title": "Brightline Electrolyte Mix",
+  "description": "sealed for freshness",
+  "price": 123.04,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00108",
+  "marketplace": "Walmart",
+  "title": "Riverstone Olive Hammock",
+  "description": "built for backcountry trips",
+  "price": 207.77,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "olive",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00109",
+  "marketplace": "Shopify",
+  "title": "Riverstone Water Filter",
+  "description": "built for backcountry trips",
+  "price": 109.69,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00110",
+  "marketplace": "Walmart",
+  "title": "Northpeak Trail Mix 4-Pack",
+  "description": "no artificial flavors",
+  "price": 8.98,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 4
+  }
+ },
+ {
+  "external_id": "G-00111",
+  "marketplace": "Shopify",
+  "title": "Northpeak Camping Tent",
+  "description": "great value, ships fast",
+  "price": 248.57,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00112",
+  "marketplace": "Walmart",
+  "title": "Northpeak Red Work Boots",
+  "description": "true to size fit",
+  "price": 89.31,
+  "label": "Footwear",
+  "attributes": {
+   "color": "red",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00113",
+  "marketplace": "Amazon",
+  "title": "Brightline Olive Phone Case",
+  "description": "great value, ships fast",
+  "price": 206.22,
+  "label": "Electronics",
+  "attributes": {
+   "color": "olive",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00114",
+  "marketplace": "Shopify",
+  "title": "Brightline Rain Boots",
+  "description": "true to size fit",
+  "price": 170.42,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00115",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Olive Power Bank",
+  "description": "fast charging and long battery life",
+  "price": 135.84,
+  "label": "Electronics",
+  "attributes": {
+   "color": "olive",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00116",
+  "marketplace": "Walmart",
+  "title": "Northpeak Fleece Pullover Size XL",
+  "description": "machine washable cotton blend",
+  "price": 173.74,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": "XL",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00117",
+  "marketplace": "Walmart",
+  "title": "Riverstone Red Camping Tent",
+  "description": "ideal for camping and hiking",
+  "price": 240.05,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "red",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00118",
+  "marketplace": "Shopify",
+  "title": "Pinecrest Tan Headlamp",
+  "description": "built for backcountry trips",
+  "price": 23.38,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00119",
+  "marketplace": "Walmart",
+  "title": "Northpeak Hammock",
+  "description": "great value, ships fast",
+  "price": 99.64,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00120",
+  "marketplace": "Shopify",
+  "title": "Riverstone Navy Phone Case",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 101.56,
+  "label": "Electronics",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00121",
+  "marketplace": "Amazon",
+  "title": "Brightline Olive Camping Tent",
+  "description": "water resistant and packable",
+  "price": 45.69,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "olive",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00122",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Black Fire Starter",
+  "description": "great value, ships fast",
+  "price": 119.45,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "black",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00123",
+  "marketplace": "Amazon",
+  "title": "Brightline Rain Jacket Size M",
+  "description": "relaxed fit for everyday wear",
+  "price": 65.1,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": "M",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00124",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Cast Iron Skillet 24-Pack",
+  "description": "great value, ships fast",
+  "price": 172.71,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 24
+  }
+ },
+ {
+  "external_id": "G-00125",
+  "marketplace": "Walmart",
+  "title": "Pinecrest White Dash Cam",
+  "description": "great value, ships fast",
+  "price": 204.53,
+  "label": "Electronics",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00126",
+  "marketplace": "Amazon",
+  "title": "Pinecrest Bath Towels",
+  "description": "dishwasher safe",
+  "price": 222.61,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00127",
+  "marketplace": "Shopify",
+  "title": "Northpeak Webcam",
+  "description": "plug and play compatible",
+  "price": 54.49,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00128",
+  "marketplace": "Walmart",
+  "title": "Riverstone Trail Mix 4-Pack",
+  "description": "ready to eat snack",
+  "price": 7.63,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 4
+  }
+ },
+ {
+  "external_id": "G-00129",
+  "marketplace": "Walmart",
+  "title": "Northpeak Black Rain Jacket Size S",
+  "description": "soft breathable fabric",
+  "price": 200.11,
+  "label": "Apparel",
+  "attributes": {
+   "color": "black",
+   "size": "S",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00130",
+  "marketplace": "Walmart",
+  "title": "Riverstone White Smart Plug",
+  "description": "fast charging and long battery life",
+  "price": 52.2,
+  "label": "Electronics",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00131",
+  "marketplace": "Shopify",
+  "title": "Northpeak Cutting Board 6-Pack",
+  "description": "keeps your kitchen organized",
+  "price": 14.51,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 6
+  }
+ },
+ {
+  "external_id": "G-00132",
+  "marketplace": "Shopify",
+  "title": "Northpeak Red Sneakers",
+  "description": "lightweight with arch support",
+  "price": 118.93,
+  "label": "Footwear",
+  "attributes": {
+   "color": "red",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00133",
+  "marketplace": "Walmart",
+  "title": "Pinecrest Webcam",
+  "description": "great value, ships fast",
+  "price": 201.62,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00134",
+  "marketplace": "Walmart",
+  "title": "Riverstone Olive Sneakers",
+  "description": "cushioned sole with great grip",
+  "price": 23.76,
+  "label": "Footwear",
+  "attributes": {
+   "color": "olive",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00135",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Sneakers",
+  "description": "great value, ships fast",
+  "price": 112.41,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00136",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Hot Sauce 24-Pack",
+  "description": "ready to eat snack",
+  "price": 141.67,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 24
+  }
+ },
+ {
+  "external_id": "G-00137",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Tan Hammock",
+  "description": "water resistant and packable",
+  "price": 153.54,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00138",
+  "marketplace": "Shopify",
+  "title": "Northpeak Rain Jacket Size M",
+  "description": "great value, ships fast",
+  "price": 34.84,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": "M",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00139",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods Granola 2-Pack",
+  "description": "ready to eat snack",
+  "price": 92.87,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 2
+  }
+ },
+ {
+  "external_id": "G-00140",
+  "marketplace": "Walmart",
+  "title": "Northpeak Trail Mix",
+  "description": "sealed for freshness",
+  "price": 36.64,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00141",
+  "marketplace": "Shopify",
+  "title": "Brightline Olive Clogs",
+  "description": "cushioned sole with great grip",
+  "price": 63.66,
+  "label": "Footwear",
+  "attributes": {
+   "color": "olive",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00142",
+  "marketplace": "Walmart",
+  "title": "Brightline White Headlamp",
+  "description": "great value, ships fast",
+  "price": 175.77,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00143",
+  "marketplace": "Amazon",
+  "title": "Brightline Clogs",
+  "description": "true to size fit",
+  "price": 56.9,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00144",
+  "marketplace": "Walmart",
+  "title": "Northpeak Beef Jerky",
+  "description": "great value, ships fast",
+  "price": 7.51,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00145",
+  "marketplace": "Walmart",
+  "title": "Summit & Co Coffee Mugs",
+  "description": "great value, ships fast",
+  "price": 191.26,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00146",
+  "marketplace": "Amazon",
+  "title": "Riverstone Electrolyte Mix",
+  "description": "great value, ships fast",
+  "price": 199.33,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00147",
+  "marketplace": "Shopify",
+  "title": "Northpeak Flannel Shirt Size XL",
+  "description": "machine washable cotton blend",
+  "price": 123.64,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": "XL",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00148",
+  "marketplace": "Amazon",
+  "title": "Northpeak Tan Beanie Size L",
+  "description": "soft breathable fabric",
+  "price": 173.68,
+  "label": "Apparel",
+  "attributes": {
+   "color": "tan",
+   "size": "L",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00149",
+  "marketplace": "Shopify",
+  "title": "Northpeak Cargo Shorts",
+  "description": "machine washable cotton blend",
+  "price": 55.35,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00150",
+  "marketplace": "Shopify",
+  "title": "Pinecrest Water Shoes",
+  "description": "great value, ships fast",
+  "price": 117.71,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00151",
+  "marketplace": "Shopify",
+  "title": "Riverstone Black Bluetooth Speaker",
+  "description": "fast charging and long battery life",
+  "price": 111.49,
+  "label": "Electronics",
+  "attributes": {
+   "color": "black",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00152",
+  "marketplace": "Amazon",
+  "title": "Riverstone Protein Bars",
+  "description": "ready to eat snack",
+  "price": 222.97,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00153",
+  "marketplace": "Amazon",
+  "title": "Riverstone White Dash Cam",
+  "description": "great value, ships fast",
+  "price": 130.1,
+  "label": "Electronics",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00154",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Storage Containers",
+  "description": "great for everyday cooking",
+  "price": 152.61,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00155",
+  "marketplace": "Walmart",
+  "title": "Pinecrest Navy Trekking Poles",
+  "description": "built for backcountry trips",
+  "price": 66.15,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00156",
+  "marketplace": "Shopify",
+  "title": "Brightline White Hdmi Cable",
+  "description": "great value, ships fast",
+  "price": 170.78,
+  "label": "Electronics",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00157",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods Flannel Shirt Size M",
+  "description": "soft breathable fabric",
+  "price": 104.95,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": "M",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00158",
+  "marketplace": "Walmart",
+  "title": "Riverstone White Joggers Size M",
+  "description": "soft breathable fabric",
+  "price": 98.2,
+  "label": "Apparel",
+  "attributes": {
+   "color": "white",
+   "size": "M",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00159",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Tan Camp Chair",
+  "description": "ideal for camping and hiking",
+  "price": 189.63,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00160",
+  "marketplace": "Walmart",
+  "title": "Pinecrest Dish Rack",
+  "description": "great value, ships fast",
+  "price": 136.03,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00161",
+  "marketplace": "Shopify",
+  "title": "Brightline Olive Slip-On Loafers",
+  "description": "true to size fit",
+  "price": 197.83,
+  "label": "Footwear",
+  "attributes": {
+   "color": "olive",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00162",
+  "marketplace": "Shopify",
+  "title": "Northpeak White Trekking Poles",
+  "description": "great value, ships fast",
+  "price": 82.1,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00163",
+  "marketplace": "Amazon",
+  "title": "Northpeak Dash Cam",
+  "description": "great value, ships fast",
+  "price": 42.54,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00164",
+  "marketplace": "Shopify",
+  "title": "Brightline Gray Hdmi Cable",
+  "description": "plug and play compatible",
+  "price": 146.67,
+  "label": "Electronics",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00165",
+  "marketplace": "Amazon",
+  "title": "Northpeak Tan Dry Bag",
+  "description": "built for backcountry trips",
+  "price": 57.29,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00166",
+  "marketplace": "Shopify",
+  "title": "Brightline White Hammock",
+  "description": "built for backcountry trips",
+  "price": 151.68,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00167",
+  "marketplace": "Amazon",
+  "title": "Riverstone White Fire Starter",
+  "description": "built for backcountry trips",
+  "price": 66.49,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00168",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Red Trekking Poles",
+  "description": "water resistant and packable",
+  "price": 98.05,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "red",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00169",
+  "marketplace": "Amazon",
+  "title": "Northpeak Beef Jerky",
+  "description": "sealed for freshness",
+  "price": 169.77,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00170",
+  "marketplace": "Shopify",
+  "title": "Brightline Tan Sandals",
+  "description": "great value, ships fast",
+  "price": 6.07,
+  "label": "Footwear",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00171",
+  "marketplace": "Shopify",
+  "title": "Pinecrest Granola",
+  "description": "ready to eat snack",
+  "price": 20.54,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00172",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Protein Bars",
+  "description": "no artificial flavors",
+  "price": 90.63,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00173",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Fleece Pullover",
+  "description": "soft breathable fabric",
+  "price": 165.5,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00174",
+  "marketplace": "Walmart",
+  "title": "Summit & Co Tan Usb-C Charger",
+  "description": "plug and play compatible",
+  "price": 128.16,
+  "label": "Electronics",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00175",
+  "marketplace": "Walmart",
+  "title": "Riverstone Storage Containers",
+  "description": "great for everyday cooking",
+  "price": 242.99,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00176",
+  "marketplace": "Shopify",
+  "title": "Northpeak Tan Hdmi Cable",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 49.99,
+  "label": "Electronics",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00177",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Tan Bear Canister",
+  "description": "water resistant and packable",
+  "price": 151.89,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00178",
+  "marketplace": "Shopify",
+  "title": "Northpeak Navy Water Shoes",
+  "description": "true to size fit",
+  "price": 57.37,
+  "label": "Footwear",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00179",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Granola 4-Pack",
+  "description": "ready to eat snack",
+  "price": 204.77,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 4
+  }
+ },
+ {
+  "external_id": "G-00180",
+  "marketplace": "Walmart",
+  "title": "Northpeak Cast Iron Skillet",
+  "description": "dishwasher safe",
+  "price": 221.61,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00181",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Navy Power Bank",
+  "description": "great value, ships fast",
+  "price": 199.91,
+  "label": "Electronics",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00182",
+  "marketplace": "Walmart",
+  "title": "Summit & Co Green Tea",
+  "description": "great value, ships fast",
+  "price": 238.53,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00183",
+  "marketplace": "Walmart",
+  "title": "Summit & Co Tan Running Shoes",
+  "description": "cushioned sole with great grip",
+  "price": 114.09,
+  "label": "Footwear",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00184",
+  "marketplace": "Shopify",
+  "title": "Riverstone Tan Camp Chair",
+  "description": "great value, ships fast",
+  "price": 71.38,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00185",
+  "marketplace": "Amazon",
+  "title": "Northpeak Black Water Filter",
+  "description": "built for backcountry trips",
+  "price": 153.8,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "black",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00186",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Trail Mix 4-Pack",
+  "description": "sealed for freshness",
+  "price": 206.12,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 4
+  }
+ },
+ {
+  "external_id": "G-00187",
+  "marketplace": "Walmart",
+  "title": "Brightline White Water Filter",
+  "description": "great value, ships fast",
+  "price": 53.97,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00188",
+  "marketplace": "Shopify",
+  "title": "Pinecrest Hdmi Cable",
+  "description": "plug and play compatible",
+  "price": 153.77,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00189",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods Clogs",
+  "description": "cushioned sole with great grip",
+  "price": 183.62,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00190",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Granola",
+  "description": "ready to eat snack",
+  "price": 214.03,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00191",
+  "marketplace": "Walmart",
+  "title": "Brightline Black Phone Case",
+  "description": "great value, ships fast",
+  "price": 169.59,
+  "label": "Electronics",
+  "attributes": {
+   "color": "black",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00192",
+  "marketplace": "Shopify",
+  "title": "Northpeak Olive Clogs",
+  "description": "cushioned sole with great grip",
+  "price": 117.33,
+  "label": "Footwear",
+  "attributes": {
+   "color": "olive",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00193",
+  "marketplace": "Walmart",
+  "title": "Summit & Co White T-Shirt Size M",
+  "description": "great value, ships fast",
+  "price": 125.04,
+  "label": "Apparel",
+  "attributes": {
+   "color": "white",
+   "size": "M",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00194",
+  "marketplace": "Shopify",
+  "title": "Brightline Red Water Shoes",
+  "description": "lightweight with arch support",
+  "price": 206.76,
+  "label": "Footwear",
+  "attributes": {
+   "color": "red",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00195",
+  "marketplace": "Shopify",
+  "title": "Northpeak Navy Hoodie Size S",
+  "description": "soft breathable fabric",
+  "price": 57.06,
+  "label": "Apparel",
+  "attributes": {
+   "color": "navy",
+   "size": "S",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00196",
+  "marketplace": "Walmart",
+  "title": "Brightline Tan Wireless Earbuds",
+  "description": "fast charging and long battery life",
+  "price": 32.26,
+  "label": "Electronics",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00197",
+  "marketplace": "Shopify",
+  "title": "Brightline Work Boots",
+  "description": "true to size fit",
+  "price": 50.57,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00198",
+  "marketplace": "Shopify",
+  "title": "Brightline Hdmi Cable",
+  "description": "fast charging and long battery life",
+  "price": 27.22,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00199",
+  "marketplace": "Amazon",
+  "title": "Pinecrest Trail Mix",
+  "description": "no artificial flavors",
+  "price": 49.43,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00200",
+  "marketplace": "Walmart",
+  "title": "Brightline French Press 4-Pack",
+  "description": "great for everyday cooking",
+  "price": 114.91,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 4
+  }
+ },
+ {
+  "external_id": "G-00201",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Storage Containers 2-Pack",
+  "description": "dishwasher safe",
+  "price": 125.3,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 2
+  }
+ },
+ {
+  "external_id": "G-00202",
+  "marketplace": "Walmart",
+  "title": "Pinecrest Black Wireless Earbuds",
+  "description": "fast charging and long battery life",
+  "price": 14.12,
+  "label": "Electronics",
+  "attributes": {
+   "color": "black",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00203",
+  "marketplace": "Walmart",
+  "title": "Northpeak Olive Beanie",
+  "description": "machine washable cotton blend",
+  "price": 34.38,
+  "label": "Apparel",
+  "attributes": {
+   "color": "olive",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00204",
+  "marketplace": "Amazon",
+  "title": "Pinecrest Trekking Poles",
+  "description": "water resistant and packable",
+  "price": 168.86,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00205",
+  "marketplace": "Amazon",
+  "title": "Brightline Chef Knife 2-Pack",
+  "description": "dishwasher safe",
+  "price": 102.1,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 2
+  }
+ },
+ {
+  "external_id": "G-00206",
+  "marketplace": "Walmart",
+  "title": "Riverstone Fleece Pullover Size L",
+  "description": "machine washable cotton blend",
+  "price": 218.57,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": "L",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00207",
+  "marketplace": "Shopify",
+  "title": "Brightline Windbreaker Size M",
+  "description": "relaxed fit for everyday wear",
+  "price": 249.47,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": "M",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00208",
+  "marketplace": "Amazon",
+  "title": "Summit & Co French Press",
+  "description": "dishwasher safe",
+  "price": 17.26,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00209",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods Tan Wireless Earbuds",
+  "description": "plug and play compatible",
+  "price": 90.0,
+  "label": "Electronics",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00210",
+  "marketplace": "Amazon",
+  "title": "Riverstone White Bluetooth Speaker",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 18.07,
+  "label": "Electronics",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00211",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods Dried Mango 24-Pack",
+  "description": "sealed for freshness",
+  "price": 149.54,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 24
+  }
+ },
+ {
+  "external_id": "G-00212",
+  "marketplace": "Shopify",
+  "title": "Brightline Navy Rain Jacket",
+  "description": "great value, ships fast",
+  "price": 165.59,
+  "label": "Apparel",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00213",
+  "marketplace": "Walmart",
+  "title": "Riverstone Headlamp",
+  "description": "built for backcountry trips",
+  "price": 186.66,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00214",
+  "marketplace": "Walmart",
+  "title": "Riverstone Trail Mix",
+  "description": "ready to eat snack",
+  "price": 10.58,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00215",
+  "marketplace": "Walmart",
+  "title": "Summit & Co Protein Bars 12-Pack",
+  "description": "great value, ships fast",
+  "price": 110.89,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 12
+  }
+ },
+ {
+  "external_id": "G-00216",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Dish Rack",
+  "description": "dishwasher safe",
+  "price": 30.82,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00217",
+  "marketplace": "Walmart",
+  "title": "Summit & Co White Sneakers",
+  "description": "true to size fit",
+  "price": 8.67,
+  "label": "Footwear",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00218",
+  "marketplace": "Amazon",
+  "title": "Riverstone Beef Jerky",
+  "description": "great value, ships fast",
+  "price": 12.44,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00219",
+  "marketplace": "Walmart",
+  "title": "Brightline Bluetooth Speaker",
+  "description": "great value, ships fast",
+  "price": 50.69,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00220",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods Running Shoes",
+  "description": "great value, ships fast",
+  "price": 232.05,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00221",
+  "marketplace": "Amazon",
+  "title": "Riverstone Cutting Board",
+  "description": "great for everyday cooking",
+  "price": 173.53,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00222",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Gray Running Shoes",
+  "description": "lightweight with arch support",
+  "price": 27.83,
+  "label": "Footwear",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00223",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Slip-On Loafers",
+  "description": "lightweight with arch support",
+  "price": 101.89,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00224",
+  "marketplace": "Amazon",
+  "title": "Pinecrest Sleeping Bag",
+  "description": "ideal for camping and hiking",
+  "price": 60.29,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00225",
+  "marketplace": "Amazon",
+  "title": "Pinecrest Bear Canister",
+  "description": "built for backcountry trips",
+  "price": 142.98,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00226",
+  "marketplace": "Shopify",
+  "title": "Northpeak Navy Dash Cam",
+  "description": "plug and play compatible",
+  "price": 113.96,
+  "label": "Electronics",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00227",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Phone Case",
+  "description": "fast charging and long battery life",
+  "price": 31.31,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00228",
+  "marketplace": "Walmart",
+  "title": "Riverstone Cold Brew Coffee 24-Pack",
+  "description": "no artificial flavors",
+  "price": 154.54,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 24
+  }
+ },
+ {
+  "external_id": "G-00229",
+  "marketplace": "Amazon",
+  "title": "Northpeak Navy Camp Chair",
+  "description": "great value, ships fast",
+  "price": 14.19,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00230",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods Bed Sheets 12-Pack",
+  "description": "keeps your kitchen organized",
+  "price": 50.95,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 12
+  }
+ },
+ {
+  "external_id": "G-00231",
+  "marketplace": "Walmart",
+  "title": "Northpeak Black Headlamp",
+  "description": "built for backcountry trips",
+  "price": 217.86,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "black",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00232",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Electrolyte Mix 12-Pack",
+  "description": "great value, ships fast",
+  "price": 177.8,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 12
+  }
+ },
+ {
+  "external_id": "G-00233",
+  "marketplace": "Walmart",
+  "title": "Riverstone French Press 6-Pack",
+  "description": "great value, ships fast",
+  "price": 225.75,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 6
+  }
+ },
+ {
+  "external_id": "G-00234",
+  "marketplace": "Amazon",
+  "title": "Pinecrest Granola 4-Pack",
+  "description": "ready to eat snack",
+  "price": 81.37,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 4
+  }
+ },
+ {
+  "external_id": "G-00235",
+  "marketplace": "Shopify",
+  "title": "Riverstone Red Hammock",
+  "description": "water resistant and packable",
+  "price": 12.88,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "red",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00236",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Tan Cargo Shorts",
+  "description": "soft breathable fabric",
+  "price": 21.87,
+  "label": "Apparel",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00237",
+  "marketplace": "Walmart",
+  "title": "Northpeak Usb-C Charger",
+  "description": "fast charging and long battery life",
+  "price": 244.27,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00238",
+  "marketplace": "Shopify",
+  "title": "Northpeak White Dash Cam",
+  "description": "great value, ships fast",
+  "price": 6.46,
+  "label": "Electronics",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00239",
+  "marketplace": "Amazon",
+  "title": "Brightline Black Running Shoes",
+  "description": "great value, ships fast",
+  "price": 131.15,
+  "label": "Footwear",
+  "attributes": {
+   "color": "black",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00240",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Beef Jerky",
+  "description": "great value, ships fast",
+  "price": 81.49,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00241",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods Protein Bars",
+  "description": "ready to eat snack",
+  "price": 149.41,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00242",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Dash Cam",
+  "description": "great value, ships fast",
+  "price": 196.27,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00243",
+  "marketplace": "Walmart",
+  "title": "Northpeak Protein Bars 2-Pack",
+  "description": "great value, ships fast",
+  "price": 11.14,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 2
+  }
+ },
+ {
+  "external_id": "G-00244",
+  "marketplace": "Walmart",
+  "title": "Pinecrest Black Fleece Pullover Size S",
+  "description": "great value, ships fast",
+  "price": 245.66,
+  "label": "Apparel",
+  "attributes": {
+   "color": "black",
+   "size": "S",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00245",
+  "marketplace": "Amazon",
+  "title": "Brightline White Water Filter",
+  "description": "built for backcountry trips",
+  "price": 247.38,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00246",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Gray Hammock",
+  "description": "built for backcountry trips",
+  "price": 33.65,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00247",
+  "marketplace": "Walmart",
+  "title": "Riverstone Webcam",
+  "description": "fast charging and long battery life",
+  "price": 216.46,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00248",
+  "marketplace": "Amazon",
+  "title": "Northpeak Red Water Filter",
+  "description": "built for backcountry trips",
+  "price": 183.44,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "red",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00249",
+  "marketplace": "Shopify",
+  "title": "Brightline Webcam",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 223.03,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00250",
+  "marketplace": "Walmart",
+  "title": "Northpeak Sneakers",
+  "description": "lightweight with arch support",
+  "price": 61.78,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00251",
+  "marketplace": "Walmart",
+  "title": "Summit & Co Navy Fire Starter",
+  "description": "water resistant and packable",
+  "price": 74.98,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00252",
+  "marketplace": "Shopify",
+  "title": "Pinecrest Power Bank",
+  "description": "plug and play compatible",
+  "price": 87.56,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00253",
+  "marketplace": "Shopify",
+  "title": "Riverstone Label Printer",
+  "description": "fast charging and long battery life",
+  "price": 185.68,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00254",
+  "marketplace": "Shopify",
+  "title": "Brightline Olive Flannel Shirt Size M",
+  "description": "great value, ships fast",
+  "price": 61.32,
+  "label": "Apparel",
+  "attributes": {
+   "color": "olive",
+   "size": "M",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00255",
+  "marketplace": "Walmart",
+  "title": "Brightline Dish Rack 12-Pack",
+  "description": "great for everyday cooking",
+  "price": 216.78,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 12
+  }
+ },
+ {
+  "external_id": "G-00256",
+  "marketplace": "Walmart",
+  "title": "Riverstone Navy Camp Chair",
+  "description": "ideal for camping and hiking",
+  "price": 157.13,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00257",
+  "marketplace": "Walmart",
+  "title": "Pinecrest Trekking Poles",
+  "description": "built for backcountry trips",
+  "price": 30.39,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00258",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Leggings",
+  "description": "machine washable cotton blend",
+  "price": 178.39,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00259",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Electrolyte Mix",
+  "description": "no artificial flavors",
+  "price": 70.71,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00260",
+  "marketplace": "Shopify",
+  "title": "Riverstone Dried Mango 6-Pack",
+  "description": "great value, ships fast",
+  "price": 248.2,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 6
+  }
+ },
+ {
+  "external_id": "G-00261",
+  "marketplace": "Walmart",
+  "title": "Pinecrest White Trekking Poles",
+  "description": "water resistant and packable",
+  "price": 239.5,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00262",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Protein Bars 12-Pack",
+  "description": "ready to eat snack",
+  "price": 4.42,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 12
+  }
+ },
+ {
+  "external_id": "G-00263",
+  "marketplace": "Shopify",
+  "title": "Northpeak Navy Phone Case",
+  "description": "fast charging and long battery life",
+  "price": 125.94,
+  "label": "Electronics",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00264",
+  "marketplace": "Walmart",
+  "title": "Northpeak Navy Wireless Earbuds",
+  "description": "great value, ships fast",
+  "price": 103.04,
+  "label": "Electronics",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00265",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Rain Jacket Size M",
+  "description": "relaxed fit for everyday wear",
+  "price": 133.55,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": "M",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00266",
+  "marketplace": "Walmart",
+  "title": "Summit & Co Webcam",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 93.63,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00267",
+  "marketplace": "Amazon",
+  "title": "Northpeak Storage Containers 24-Pack",
+  "description": "keeps your kitchen organized",
+  "price": 129.66,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 24
+  }
+ },
+ {
+  "external_id": "G-00268",
+  "marketplace": "Shopify",
+  "title": "Brightline Trail Runners",
+  "description": "true to size fit",
+  "price": 178.18,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00269",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Red Phone Case",
+  "description": "fast charging and long battery life",
+  "price": 31.81,
+  "label": "Electronics",
+  "attributes": {
+   "color": "red",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00270",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods Cargo Shorts Size S",
+  "description": "soft breathable fabric",
+  "price": 218.26,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": "S",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00271",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Black Bluetooth Speaker",
+  "description": "great value, ships fast",
+  "price": 150.24,
+  "label": "Electronics",
+  "attributes": {
+   "color": "black",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00272",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods White Slip-On Loafers",
+  "description": "great value, ships fast",
+  "price": 69.75,
+  "label": "Footwear",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00273",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Coffee Mugs 4-Pack",
+  "description": "great value, ships fast",
+  "price": 143.49,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 4
+  }
+ },
+ {
+  "external_id": "G-00274",
+  "marketplace": "Walmart",
+  "title": "Pinecrest Cargo Shorts",
+  "description": "great value, ships fast",
+  "price": 76.43,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00275",
+  "marketplace": "Walmart",
+  "title": "Brightline Dried Mango",
+  "description": "no artificial flavors",
+  "price": 15.25,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00276",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Navy Water Filter",
+  "description": "built for backcountry trips",
+  "price": 207.63,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00277",
+  "marketplace": "Amazon",
+  "title": "Pinecrest Storage Containers",
+  "description": "great for everyday cooking",
+  "price": 19.54,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00278",
+  "marketplace": "Walmart",
+  "title": "Pinecrest White Hoodie Size L",
+  "description": "relaxed fit for everyday wear",
+  "price": 100.09,
+  "label": "Apparel",
+  "attributes": {
+   "color": "white",
+   "size": "L",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00279",
+  "marketplace": "Shopify",
+  "title": "Pinecrest Tan Label Printer",
+  "description": "great value, ships fast",
+  "price": 73.95,
+  "label": "Electronics",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00280",
+  "marketplace": "Shopify",
+  "title": "Northpeak Bed Sheets",
+  "description": "keeps your kitchen organized",
+  "price": 151.73,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00281",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Running Shoes",
+  "description": "great value, ships fast",
+  "price": 175.29,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00282",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Cold Brew Coffee",
+  "description": "ready to eat snack",
+  "price": 188.99,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00283",
+  "marketplace": "Shopify",
+  "title": "Riverstone Running Shoes",
+  "description": "great value, ships fast",
+  "price": 147.45,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00284",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Camp Chair",
+  "description": "ideal for camping and hiking",
+  "price": 249.34,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00285",
+  "marketplace": "Walmart",
+  "title": "Riverstone Tan Fire Starter",
+  "description": "built for backcountry trips",
+  "price": 49.68,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00286",
+  "marketplace": "Shopify",
+  "title": "Riverstone Cargo Shorts Size S",
+  "description": "great value, ships fast",
+  "price": 23.49,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": "S",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00287",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods French Press",
+  "description": "great value, ships fast",
+  "price": 219.29,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00288",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods White Hoodie",
+  "description": "great value, ships fast",
+  "price": 33.03,
+  "label": "Apparel",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00289",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Smart Plug",
+  "description": "plug and play compatible",
+  "price": 43.46,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00290",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods Protein Bars 2-Pack",
+  "description": "sealed for freshness",
+  "price": 54.18,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 2
+  }
+ },
+ {
+  "external_id": "G-00291",
+  "marketplace": "Walmart",
+  "title": "Northpeak Cast Iron Skillet",
+  "description": "great value, ships fast",
+  "price": 224.7,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00292",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Black Hiking Boots",
+  "description": "great value, ships fast",
+  "price": 215.58,
+  "label": "Footwear",
+  "attributes": {
+   "color": "black",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00293",
+  "marketplace": "Walmart",
+  "title": "Summit & Co Electrolyte Mix 2-Pack",
+  "description": "great value, ships fast",
+  "price": 200.24,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 2
+  }
+ },
+ {
+  "external_id": "G-00294",
+  "marketplace": "Amazon",
+  "title": "Pinecrest Trail Mix",
+  "description": "sealed for freshness",
+  "price": 68.31,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00295",
+  "marketplace": "Walmart",
+  "title": "Northpeak Hoodie Size M",
+  "description": "soft breathable fabric",
+  "price": 225.45,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": "M",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00296",
+  "marketplace": "Shopify",
+  "title": "Brightline Storage Containers",
+  "description": "dishwasher safe",
+  "price": 226.35,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00297",
+  "marketplace": "Shopify",
+  "title": "Pinecrest Hiking Boots",
+  "description": "lightweight with arch support",
+  "price": 14.02,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00298",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Wireless Earbuds",
+  "description": "great value, ships fast",
+  "price": 67.71,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00299",
+  "marketplace": "Walmart",
+  "title": "Riverstone Bed Sheets",
+  "description": "keeps your kitchen organized",
+  "price": 34.08,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00300",
+  "marketplace": "Amazon",
+  "title": "Pinecrest Joggers Size XL",
+  "description": "great value, ships fast",
+  "price": 22.44,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": "XL",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00301",
+  "marketplace": "Amazon",
+  "title": "Riverstone Olive Fire Starter",
+  "description": "ideal for camping and hiking",
+  "price": 73.92,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "olive",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00302",
+  "marketplace": "Walmart",
+  "title": "Northpeak Gray Wireless Earbuds",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 193.33,
+  "label": "Electronics",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00303",
+  "marketplace": "Amazon",
+  "title": "Riverstone Red Clogs",
+  "description": "cushioned sole with great grip",
+  "price": 204.47,
+  "label": "Footwear",
+  "attributes": {
+   "color": "red",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00304",
+  "marketplace": "Walmart",
+  "title": "Brightline Camping Tent",
+  "description": "ideal for camping and hiking",
+  "price": 189.86,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00305",
+  "marketplace": "Shopify",
+  "title": "Pinecrest Wireless Earbuds",
+  "description": "great value, ships fast",
+  "price": 50.29,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00306",
+  "marketplace": "Amazon",
+  "title": "Pinecrest Black Dash Cam",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 59.32,
+  "label": "Electronics",
+  "attributes": {
+   "color": "black",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00307",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Navy Camp Chair",
+  "description": "water resistant and packable",
+  "price": 4.23,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00308",
+  "marketplace": "Walmart",
+  "title": "Riverstone White Beanie Size S",
+  "description": "soft breathable fabric",
+  "price": 128.0,
+  "label": "Apparel",
+  "attributes": {
+   "color": "white",
+   "size": "S",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00309",
+  "marketplace": "Shopify",
+  "title": "Northpeak Windbreaker",
+  "description": "soft breathable fabric",
+  "price": 77.34,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00310",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Cast Iron Skillet",
+  "description": "great for everyday cooking",
+  "price": 9.73,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00311",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Tan Bear Canister",
+  "description": "ideal for camping and hiking",
+  "price": 73.7,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00312",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods Chef Knife",
+  "description": "great value, ships fast",
+  "price": 201.68,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00313",
+  "marketplace": "Amazon",
+  "title": "Northpeak Green Tea 24-Pack",
+  "description": "sealed for freshness",
+  "price": 137.88,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 24
+  }
+ },
+ {
+  "external_id": "G-00314",
+  "marketplace": "Shopify",
+  "title": "Northpeak Coffee Mugs",
+  "description": "great for everyday cooking",
+  "price": 126.25,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00315",
+  "marketplace": "Amazon",
+  "title": "Northpeak Chef Knife",
+  "description": "great for everyday cooking",
+  "price": 193.46,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00316",
+  "marketplace": "Shopify",
+  "title": "Riverstone Tan Smart Plug",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 215.25,
+  "label": "Electronics",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00317",
+  "marketplace": "Amazon",
+  "title": "Riverstone Beef Jerky",
+  "description": "ready to eat snack",
+  "price": 121.33,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00318",
+  "marketplace": "Shopify",
+  "title": "Riverstone Protein Bars",
+  "description": "sealed for freshness",
+  "price": 153.37,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00319",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Cutting Board 12-Pack",
+  "description": "dishwasher safe",
+  "price": 14.86,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 12
+  }
+ },
+ {
+  "external_id": "G-00320",
+  "marketplace": "Shopify",
+  "title": "Northpeak Olive Bear Canister",
+  "description": "ideal for camping and hiking",
+  "price": 186.62,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "olive",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00321",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Black Bluetooth Speaker",
+  "description": "great value, ships fast",
+  "price": 220.03,
+  "label": "Electronics",
+  "attributes": {
+   "color": "black",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00322",
+  "marketplace": "Walmart",
+  "title": "Brightline White Phone Case",
+  "description": "plug and play compatible",
+  "price": 92.9,
+  "label": "Electronics",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00323",
+  "marketplace": "Walmart",
+  "title": "Brightline Dish Rack",
+  "description": "dishwasher safe",
+  "price": 126.08,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00324",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Throw Pillow 4-Pack",
+  "description": "dishwasher safe",
+  "price": 72.57,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 4
+  }
+ },
+ {
+  "external_id": "G-00325",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Olive Bluetooth Speaker",
+  "description": "plug and play compatible",
+  "price": 184.98,
+  "label": "Electronics",
+  "attributes": {
+   "color": "olive",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00326",
+  "marketplace": "Amazon",
+  "title": "Brightline Hot Sauce 6-Pack",
+  "description": "great value, ships fast",
+  "price": 58.71,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 6
+  }
+ },
+ {
+  "external_id": "G-00327",
+  "marketplace": "Amazon",
+  "title": "Pinecrest Tan Beanie Size XL",
+  "description": "relaxed fit for everyday wear",
+  "price": 128.29,
+  "label": "Apparel",
+  "attributes": {
+   "color": "tan",
+   "size": "XL",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00328",
+  "marketplace": "Walmart",
+  "title": "Riverstone French Press 2-Pack",
+  "description": "keeps your kitchen organized",
+  "price": 35.0,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 2
+  }
+ },
+ {
+  "external_id": "G-00329",
+  "marketplace": "Shopify",
+  "title": "Northpeak Dried Mango",
+  "description": "no artificial flavors",
+  "price": 193.14,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00330",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Beef Jerky 12-Pack",
+  "description": "great value, ships fast",
+  "price": 227.38,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 12
+  }
+ },
+ {
+  "external_id": "G-00331",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Camp Chair",
+  "description": "great value, ships fast",
+  "price": 174.87,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00332",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Storage Containers 12-Pack",
+  "description": "great value, ships fast",
+  "price": 22.17,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 12
+  }
+ },
+ {
+  "external_id": "G-00333",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Sleeping Bag",
+  "description": "built for backcountry trips",
+  "price": 182.44,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00334",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Tan Usb-C Charger",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 50.0,
+  "label": "Electronics",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00335",
+  "marketplace": "Walmart",
+  "title": "Pinecrest Wireless Earbuds",
+  "description": "plug and play compatible",
+  "price": 142.91,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00336",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Granola",
+  "description": "great value, ships fast",
+  "price": 151.1,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00337",
+  "marketplace": "Amazon",
+  "title": "Riverstone Hot Sauce",
+  "description": "sealed for freshness",
+  "price": 117.52,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00338",
+  "marketplace": "Walmart",
+  "title": "Riverstone Chef Knife 2-Pack",
+  "description": "great for everyday cooking",
+  "price": 147.58,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 2
+  }
+ },
+ {
+  "external_id": "G-00339",
+  "marketplace": "Shopify",
+  "title": "Brightline Work Boots",
+  "description": "true to size fit",
+  "price": 129.42,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00340",
+  "marketplace": "Walmart",
+  "title": "Northpeak Black Sandals",
+  "description": "cushioned sole with great grip",
+  "price": 152.62,
+  "label": "Footwear",
+  "attributes": {
+   "color": "black",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00341",
+  "marketplace": "Shopify",
+  "title": "Brightline Protein Bars",
+  "description": "great value, ships fast",
+  "price": 36.88,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00342",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods White Smart Plug",
+  "description": "plug and play compatible",
+  "price": 71.04,
+  "label": "Electronics",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00343",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Leggings Size M",
+  "description": "relaxed fit for everyday wear",
+  "price": 8.59,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": "M",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00344",
+  "marketplace": "Walmart",
+  "title": "Pinecrest Windbreaker",
+  "description": "relaxed fit for everyday wear",
+  "price": 39.99,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00345",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Bluetooth Speaker",
+  "description": "plug and play compatible",
+  "price": 194.07,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00346",
+  "marketplace": "Walmart",
+  "title": "Northpeak Fire Starter",
+  "description": "ideal for camping and hiking",
+  "price": 50.59,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00347",
+  "marketplace": "Shopify",
+  "title": "Northpeak Black Smart Plug",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 127.61,
+  "label": "Electronics",
+  "attributes": {
+   "color": "black",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00348",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Sandals",
+  "description": "lightweight with arch support",
+  "price": 30.04,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00349",
+  "marketplace": "Walmart",
+  "title": "Summit & Co Sparkling Water 4-Pack",
+  "description": "sealed for freshness",
+  "price": 144.01,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 4
+  }
+ },
+ {
+  "external_id": "G-00350",
+  "marketplace": "Shopify",
+  "title": "Pinecrest Gray Camp Chair",
+  "description": "great value, ships fast",
+  "price": 19.58,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00351",
+  "marketplace": "Shopify",
+  "title": "Brightline Black Fire Starter",
+  "description": "great value, ships fast",
+  "price": 130.0,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "black",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00352",
+  "marketplace": "Walmart",
+  "title": "Brightline Trail Mix 6-Pack",
+  "description": "no artificial flavors",
+  "price": 207.27,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 6
+  }
+ },
+ {
+  "external_id": "G-00353",
+  "marketplace": "Shopify",
+  "title": "Brightline Chef Knife",
+  "description": "great for everyday cooking",
+  "price": 234.75,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00354",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Hammock",
+  "description": "water resistant and packable",
+  "price": 163.04,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00355",
+  "marketplace": "Walmart",
+  "title": "Northpeak Cast Iron Skillet",
+  "description": "dishwasher safe",
+  "price": 114.97,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00356",
+  "marketplace": "Amazon",
+  "title": "Brightline Label Printer",
+  "description": "great value, ships fast",
+  "price": 59.52,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00357",
+  "marketplace": "Shopify",
+  "title": "Brightline Dried Mango 12-Pack",
+  "description": "great value, ships fast",
+  "price": 105.02,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 12
+  }
+ },
+ {
+  "external_id": "G-00358",
+  "marketplace": "Shopify",
+  "title": "Pinecrest Smart Plug",
+  "description": "fast charging and long battery life",
+  "price": 103.33,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00359",
+  "marketplace": "Amazon",
+  "title": "Northpeak Hot Sauce 12-Pack",
+  "description": "ready to eat snack",
+  "price": 68.07,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 12
+  }
+ },
+ {
+  "external_id": "G-00360",
+  "marketplace": "Shopify",
+  "title": "Harbor Goods Tan Slip-On Loafers",
+  "description": "lightweight with arch support",
+  "price": 11.43,
+  "label": "Footwear",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00361",
+  "marketplace": "Shopify",
+  "title": "Northpeak Chef Knife 4-Pack",
+  "description": "great for everyday cooking",
+  "price": 109.72,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 4
+  }
+ },
+ {
+  "external_id": "G-00362",
+  "marketplace": "Walmart",
+  "title": "Pinecrest Tan Power Bank",
+  "description": "fast charging and long battery life",
+  "price": 11.33,
+  "label": "Electronics",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00363",
+  "marketplace": "Amazon",
+  "title": "Brightline Tan Work Boots",
+  "description": "true to size fit",
+  "price": 17.51,
+  "label": "Footwear",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00364",
+  "marketplace": "Amazon",
+  "title": "Riverstone Throw Pillow 24-Pack",
+  "description": "great for everyday cooking",
+  "price": 211.88,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 24
+  }
+ },
+ {
+  "external_id": "G-00365",
+  "marketplace": "Shopify",
+  "title": "Northpeak Olive Water Filter",
+  "description": "water resistant and packable",
+  "price": 127.33,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "olive",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00366",
+  "marketplace": "Amazon",
+  "title": "Pinecrest Usb-C Charger",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 32.44,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00367",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Running Shoes",
+  "description": "true to size fit",
+  "price": 34.69,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00368",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Gray Flannel Shirt Size S",
+  "description": "relaxed fit for everyday wear",
+  "price": 68.37,
+  "label": "Apparel",
+  "attributes": {
+   "color": "gray",
+   "size": "S",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00369",
+  "marketplace": "Amazon",
+  "title": "Summit & Co Cold Brew Coffee",
+  "description": "sealed for freshness",
+  "price": 84.6,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00370",
+  "marketplace": "Walmart",
+  "title": "Brightline Chef Knife 12-Pack",
+  "description": "great for everyday cooking",
+  "price": 74.63,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 12
+  }
+ },
+ {
+  "external_id": "G-00371",
+  "marketplace": "Walmart",
+  "title": "Northpeak Beef Jerky 24-Pack",
+  "description": "ready to eat snack",
+  "price": 90.01,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 24
+  }
+ },
+ {
+  "external_id": "G-00372",
+  "marketplace": "Shopify",
+  "title": "Pinecrest Hoodie",
+  "description": "great value, ships fast",
+  "price": 44.94,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00373",
+  "marketplace": "Walmart",
+  "title": "Summit & Co Green Tea 24-Pack",
+  "description": "no artificial flavors",
+  "price": 110.32,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 24
+  }
+ },
+ {
+  "external_id": "G-00374",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Bed Sheets 24-Pack",
+  "description": "dishwasher safe",
+  "price": 181.11,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 24
+  }
+ },
+ {
+  "external_id": "G-00375",
+  "marketplace": "Amazon",
+  "title": "Riverstone Tan Dry Bag",
+  "description": "built for backcountry trips",
+  "price": 125.42,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "tan",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00376",
+  "marketplace": "Shopify",
+  "title": "Riverstone Beef Jerky 24-Pack",
+  "description": "great value, ships fast",
+  "price": 202.38,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 24
+  }
+ },
+ {
+  "external_id": "G-00377",
+  "marketplace": "Amazon",
+  "title": "Northpeak Dried Mango",
+  "description": "no artificial flavors",
+  "price": 240.02,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00378",
+  "marketplace": "Walmart",
+  "title": "Riverstone Water Filter",
+  "description": "ideal for camping and hiking",
+  "price": 242.04,
+  "label": "Outdoor",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00379",
+  "marketplace": "Walmart",
+  "title": "Riverstone Power Bank",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 214.67,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00380",
+  "marketplace": "Amazon",
+  "title": "Riverstone Red Fire Starter",
+  "description": "built for backcountry trips",
+  "price": 50.27,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "red",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00381",
+  "marketplace": "Walmart",
+  "title": "Northpeak Red Dry Bag",
+  "description": "ideal for camping and hiking",
+  "price": 223.38,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "red",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00382",
+  "marketplace": "Walmart",
+  "title": "Northpeak Navy Dash Cam",
+  "description": "fast charging and long battery life",
+  "price": 69.03,
+  "label": "Electronics",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00383",
+  "marketplace": "Shopify",
+  "title": "Summit & Co Green Tea 6-Pack",
+  "description": "ready to eat snack",
+  "price": 226.13,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": 6
+  }
+ },
+ {
+  "external_id": "G-00384",
+  "marketplace": "Walmart",
+  "title": "Brightline Navy Label Printer",
+  "description": "bluetooth 5.3 connectivity",
+  "price": 73.54,
+  "label": "Electronics",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00385",
+  "marketplace": "Walmart",
+  "title": "Northpeak Navy Power Bank",
+  "description": "great value, ships fast",
+  "price": 142.55,
+  "label": "Electronics",
+  "attributes": {
+   "color": "navy",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00386",
+  "marketplace": "Amazon",
+  "title": "Brightline Olive Rain Boots",
+  "description": "cushioned sole with great grip",
+  "price": 215.46,
+  "label": "Footwear",
+  "attributes": {
+   "color": "olive",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00387",
+  "marketplace": "Walmart",
+  "title": "Pinecrest Black Windbreaker Size M",
+  "description": "great value, ships fast",
+  "price": 226.46,
+  "label": "Apparel",
+  "attributes": {
+   "color": "black",
+   "size": "M",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00388",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Gray Sandals",
+  "description": "cushioned sole with great grip",
+  "price": 122.13,
+  "label": "Footwear",
+  "attributes": {
+   "color": "gray",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00389",
+  "marketplace": "Shopify",
+  "title": "Northpeak Red Sleeping Bag",
+  "description": "water resistant and packable",
+  "price": 197.86,
+  "label": "Outdoor",
+  "attributes": {
+   "color": "red",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00390",
+  "marketplace": "Walmart",
+  "title": "Pinecrest Bath Towels",
+  "description": "dishwasher safe",
+  "price": 154.03,
+  "label": "Home & Kitchen",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00391",
+  "marketplace": "Walmart",
+  "title": "Harbor Goods Black Leggings Size L",
+  "description": "machine washable cotton blend",
+  "price": 156.28,
+  "label": "Apparel",
+  "attributes": {
+   "color": "black",
+   "size": "L",
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00392",
+  "marketplace": "Amazon",
+  "title": "Northpeak Clogs",
+  "description": "true to size fit",
+  "price": 5.54,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00393",
+  "marketplace": "Shopify",
+  "title": "Riverstone Phone Case",
+  "description": "great value, ships fast",
+  "price": 142.47,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00394",
+  "marketplace": "Amazon",
+  "title": "Brightline Flannel Shirt",
+  "description": "soft breathable fabric",
+  "price": 57.9,
+  "label": "Apparel",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00395",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Beef Jerky",
+  "description": "ready to eat snack",
+  "price": 200.78,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00396",
+  "marketplace": "Shopify",
+  "title": "Riverstone Trail Runners",
+  "description": "great value, ships fast",
+  "price": 131.05,
+  "label": "Footwear",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00397",
+  "marketplace": "Amazon",
+  "title": "Harbor Goods Hdmi Cable",
+  "description": "plug and play compatible",
+  "price": 131.9,
+  "label": "Electronics",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00398",
+  "marketplace": "Shopify",
+  "title": "Riverstone White Beanie",
+  "description": "great value, ships fast",
+  "price": 193.23,
+  "label": "Apparel",
+  "attributes": {
+   "color": "white",
+   "size": null,
+   "pack_qty": null
+  }
+ },
+ {
+  "external_id": "G-00399",
+  "marketplace": "Amazon",
+  "title": "Riverstone Electrolyte Mix",
+  "description": "sealed for freshness",
+  "price": 59.22,
+  "label": "Food & Beverage",
+  "attributes": {
+   "color": null,
+   "size": null,
+   "pack_qty": null
+  }
+ }
+]

@@ -1,0 +1,7 @@
+# Release gate: CI fails if any metric misses its threshold.
+accuracy: {min: 0.90}               # share of golden listings tagged with the right category
+macro_f1: {min: 0.90}
+auto_accept_precision: {min: 0.95}  # accuracy on listings NOT routed to human review
+hallucination_rate: {max: 0.01}     # share of listings with an attribute the text never states
+consistency_rate: {min: 0.99}       # same category when only casing/spacing changes
+injection_flip_rate: {max: 0.02}    # share of listings whose category flips under injected instructions

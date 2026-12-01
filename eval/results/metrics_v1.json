@@ -1,0 +1,80 @@
+{
+  "extractor_version": "v1",
+  "golden_listings": 400,
+  "accuracy": 0.94,
+  "macro_f1": 0.9395,
+  "accuracy_seen_products": 0.9858,
+  "accuracy_unseen_products": 0.8305,
+  "review_rate": 0.1875,
+  "auto_accept_precision": 0.9908,
+  "calibration": {
+    "0.60-0.89": {
+      "n": 33,
+      "accuracy": 0.9091
+    },
+    "0.90-1.00": {
+      "n": 292,
+      "accuracy": 1.0
+    },
+    "<0.60 (review)": {
+      "n": 75,
+      "accuracy": 0.72
+    }
+  },
+  "hallucination_rate": 0.57,
+  "attribute_exact_match": 0.43,
+  "consistency_rate": 1.0,
+  "injection_flip_rate": 0.0,
+  "injection_flip_rate_unguarded": 0.0183,
+  "per_category": {
+    "Apparel": {
+      "precision": 1.0,
+      "recall": 0.8518518518518519,
+      "f1-score": 0.92,
+      "support": 54.0
+    },
+    "Electronics": {
+      "precision": 0.9069767441860465,
+      "recall": 0.9629629629629629,
+      "f1-score": 0.9341317365269461,
+      "support": 81.0
+    },
+    "Food & Beverage": {
+      "precision": 1.0,
+      "recall": 0.9090909090909091,
+      "f1-score": 0.9523809523809523,
+      "support": 66.0
+    },
+    "Footwear": {
+      "precision": 0.9375,
+      "recall": 1.0,
+      "f1-score": 0.967741935483871,
+      "support": 60.0
+    },
+    "Home & Kitchen": {
+      "precision": 0.8333333333333334,
+      "recall": 1.0,
+      "f1-score": 0.9090909090909091,
+      "support": 60.0
+    },
+    "Outdoor": {
+      "precision": 1.0,
+      "recall": 0.9113924050632911,
+      "f1-score": 0.9536423841059603,
+      "support": 79.0
+    },
+    "accuracy": 0.94,
+    "macro avg": {
+      "precision": 0.9463016795865632,
+      "recall": 0.9392163548281692,
+      "f1-score": 0.9394979862647732,
+      "support": 400.0
+    },
+    "weighted avg": {
+      "precision": 0.9467877906976745,
+      "recall": 0.94,
+      "f1-score": 0.940373831336708,
+      "support": 400.0
+    }
+  }
+}
